@@ -1,0 +1,8 @@
+{
+  "name": "Remix repogaurd",
+  "description": "Inspect any GitHub repository or project ZIP before opening the code. Get prioritized findings, file evidence, test detection, and a human review checklist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
